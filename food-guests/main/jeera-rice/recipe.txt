@@ -1,2 +1,7 @@
 this is recipe
+this is 2nd step
+<<<<<<< HEAD
 2nd step
+=======
+this is 2nd step
+>>>>>>> feature/jeera-rice
